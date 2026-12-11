@@ -1,5 +1,7 @@
 # IT Operations Hub
 
+[**Open the live demo**](https://herzao.github.io/it-operations-hub/) · [![CI](https://github.com/herzao/it-operations-hub/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/herzao/it-operations-hub/actions/workflows/ci.yml)
+
 A fictional IT operations workspace for exploring on-call coverage, operational knowledge, escalation, incidents, and maintenance. Built as an independent AI Mastery 2027 portfolio project.
 
 ## Local development
